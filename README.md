@@ -43,5 +43,14 @@ uvicorn main:app --reload --port 8000
 - Si Git no funciona: verificar `git config user.name` y `git config user.email`
 - Si necesitas cambiar el email: usar el email privado de GitHub desde Settings → Emails
 
-# Relfexion final
+## Relfexion final semana 1
 - Esta semana aprendí qué es una API REST y cómo crear una con FastAPI. Logré instalar el entorno, ejecutar el servidor local y ver la documentación automática en /docs. Me pareció muy útil ver los endpoints funcionando desde el navegador y entender cómo se comunican las aplicaciones a través de HTTP.
+
+## Relfexion final semana 2
+- Con Pydantic, la API solo acepta datos bien formateados, lo que hace que mi código sea más seguro y fácil de arreglar cuando hay problemas
+
+- También integré parámetros de ruta y query para hacer los endpoints más flexibles y añadí modelos de respuesta para estructurar mejor la información que envío. Me ayudó mucho entender cómo hacer la API más profesional y fácil de mantener, comparado con la simplicidad de la semana pasada.
+
+- Esta semana aprendí a validar automáticamente los datos con Pydantic, mejorando la seguridad y confiabilidad de la API. También usé type hints para mejorar la claridad del código y creé endpoints con parámetros en ruta y query para hacer la API más flexible y potente.
+
+- En conclusión Con Pydantic, la API solo acepta datos bien formateados, lo que hace que el código sea más seguro y fácil de mantener. Integré parámetros de ruta y query para hacer los endpoints más flexibles. Añadí modelos de respuesta para estructurar mejor la información que la API envía. Entendí cómo hacer la API más profesional y mantenible, comparado con la simplicidad inicial. 
